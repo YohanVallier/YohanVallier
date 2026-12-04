@@ -33,7 +33,7 @@
 </p>
 
 <p>
-  <a href="https://yohanvallier.github.io/VALLIERFLUX/"><kbd><b>&nbsp;&nbsp;🌐 VALLIER.FLUX Portfolio&nbsp;&nbsp;</b></kbd></a>
+  <a href="https://yohanvallier.github.io/VALLIERFLUX/"><kbd><b>&nbsp;&nbsp;# <img src="public/favicon.svg" alt="VALLIER.FLUX" width="32" /> VALLIER.FLUX Portfolio&nbsp;&nbsp;</b></kbd></a>
   &nbsp;
   <kbd>&nbsp;🟢 Open for Freelance (Brazil &amp; Worldwide)&nbsp;</kbd>
   &nbsp;
@@ -237,7 +237,7 @@ The technologies below reflect tools used in my projects, practical familiarity,
       <code>FastAPI</code> <code>HTTPX</code> <code>SQLAlchemy</code> <code>Docker</code>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/YohanVallier/VALLIERFLUX"><b>🌐 VALLIER.FLUX — Portfolio Website</b></a><br />
+      <a href="https://github.com/YohanVallier/VALLIERFLUX"><b># <img src="public/favicon.svg" alt="VALLIER.FLUX" width="32" /> VALLIER.FLUX — Portfolio Website</b></a><br />
       <sub>Black-and-purple component-based portfolio built with React 19, TypeScript, Vite 7, and automated QA tooling.</sub><br />
       <code>React 19</code> <code>TypeScript</code> <code>Vite 7</code> <code>Playwright</code>
     </td>
@@ -578,7 +578,7 @@ Need to organize data, automate a repetitive process, build an n8n AI workflow, 
 </p>
 
 <p>
-  <a href="https://yohanvallier.github.io/VALLIERFLUX/"><kbd><b>&nbsp;&nbsp;🌐 Portfólio VALLIER.FLUX&nbsp;&nbsp;</b></kbd></a>
+  <a href="https://yohanvallier.github.io/VALLIERFLUX/"><kbd><b>&nbsp;&nbsp;# <img src="public/favicon.svg" alt="VALLIER.FLUX" width="32" /> Portfólio VALLIER.FLUX&nbsp;&nbsp;</b></kbd></a>
   &nbsp;
   <kbd>&nbsp;🟢 Disponível para Freelance (Brasil e Exterior)&nbsp;</kbd>
   &nbsp;
@@ -782,7 +782,7 @@ As tecnologias abaixo refletem ferramentas utilizadas nos meus projetos, familia
       <code>FastAPI</code> <code>HTTPX</code> <code>SQLAlchemy</code> <code>Docker</code>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/YohanVallier/VALLIERFLUX"><b>🌐 VALLIER.FLUX — Site de Portfólio</b></a><br />
+      <a href="https://github.com/YohanVallier/VALLIERFLUX"><b># <img src="public/favicon.svg" alt="VALLIER.FLUX" width="32" /> VALLIER.FLUX — Site de Portfólio</b></a><br />
       <sub>Portfólio tecnológico em preto e roxo desenvolvido com React 19, TypeScript, Vite 7 e suíte de qualidade.</sub><br />
       <code>React 19</code> <code>TypeScript</code> <code>Vite 7</code> <code>Playwright</code>
     </td>
@@ -991,7 +991,7 @@ Plataforma auto-hospedada para monitorar disponibilidade e desempenho de APIs e 
 
 ---
 
-### 🌐 [VALLIER.FLUX — Site de Portfólio Profissional](https://github.com/YohanVallier/VALLIERFLUX)
+### # <img src="public/favicon.svg" alt="VALLIER.FLUX" width="32" /> [VALLIER.FLUX — Site de Portfólio Profissional](https://github.com/YohanVallier/VALLIERFLUX)
 
 Meu site de portfólio profissional para apresentar projetos e serviços em Ciência de Dados, Automação e Desenvolvimento Full Stack. Utiliza identidade visual tecnológica em preto e roxo, reunindo perfil, competências, projetos, experiência e canais de contato.
 
