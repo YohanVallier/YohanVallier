@@ -33,7 +33,7 @@
 </p>
 
 <p>
-  <a href="https://yohanvallier.github.io/VALLIERFLUX/"><kbd><b>&nbsp;&nbsp;# <img src="public/favicon.svg" alt="VALLIER.FLUX" width="32" /> VALLIER.FLUX Portfolio&nbsp;&nbsp;</b></kbd></a>
+  # <img src="https://raw.githubusercontent.com/YohanVallier/VALLIERFLUX/main/public/favicon.svg" alt="" width="32" align="absmiddle" /> VALLIER.FLUX — Portfolio Website
   &nbsp;
   <kbd>&nbsp;🟢 Open for Freelance (Brazil &amp; Worldwide)&nbsp;</kbd>
   &nbsp;
