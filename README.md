@@ -61,9 +61,11 @@
 
 ## 👨‍💻 About Me
 
-I'm a **Data Science student and developer** working across data analysis, Python automation, multi-agent AI workflow orchestration, and full stack development. I build solutions ranging from data pipelines, automated software factories, and business reports to responsive websites, landing pages, and application features.
+I'm a **Data Science student and a beginner full stack developer**, learning with the Cursor editor and building my own projects. I work on data analysis, Python automation, multi-agent AI workflow orchestration, and **full stack development** (front-end and back-end). I build solutions ranging from data pipelines, automated software factories, and business reports to responsive websites, landing pages, and application features.
 
-On the **data & automation** side, I work with collecting, cleaning, transforming, exploring, and visualizing information, as well as orchestrating multi-agent pipelines in **n8n** with **OpenAI**, **DeepSeek**, and **Python**. On the **development** side, I use technologies such as **JavaScript, TypeScript, React, HTML, CSS, PHP, and FastAPI** to create and improve web experiences, while also exploring mobile development and practical software integrations.
+I'm honest about where I am: I have no client, contract, or delivered project yet, and every project listed here is in development. What I can do today comes from what exists in my repositories. I don't claim expertise, metrics, or results I haven't produced.
+
+My current study focus has two fronts: organizing and cleaning data (mainly spreadsheets) and automating that routine with **Python**. Around them I practice multi-agent pipelines in **n8n** with **OpenAI**, **DeepSeek**, and **Python**, and **full stack development**: front-end with **HTML, CSS, JavaScript, TypeScript, and React**, and back-end with **Python, FastAPI, and PHP**, including APIs and database integration.
 
 I also work with WordPress adjustments, basic infrastructure setup, and software quality assurance (QA), including functional testing, troubleshooting, and bug reporting. I value clear communication, readable code, documentation, version control, and solutions tailored to each project's scope.
 
@@ -74,7 +76,7 @@ flowchart LR
     A --> D[Full Stack & Web]
     B --> B1[Python · Pandas · SQL · Power BI]
     C --> C1[n8n Multi-Agent · Playwright · APIs]
-    D --> D1[React · TypeScript · FastAPI · PHP]
+    D --> D1[Front-end: React · TS · JS — Back-end: FastAPI · PHP]
     B1 --> E[Practical & Maintainable Solution]
     C1 --> E
     D1 --> E
@@ -102,6 +104,7 @@ flowchart LR
 
 ## 🛠️ What I Can Help With
 
+> These are areas I'm studying and practicing in my own projects. **Two are my current main fronts** — data cleaning/analysis and Python automation. Full stack is where I'm growing now. The rest is study and practice, not a finished offer.
 <table>
   <tr>
     <td width="50%" valign="top">
@@ -137,7 +140,7 @@ flowchart LR
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h3>🌐 Front-End &amp; Full Stack Web Development</h3>
+      <h3>🌐 Full Stack Web Development (front-end + back-end)</h3>
       <ul>
         <li>Responsive interfaces with HTML, CSS, JavaScript, TypeScript, and React.</li>
         <li>REST APIs with FastAPI and server-side logic with PHP.</li>
@@ -488,6 +491,7 @@ My professional portfolio website presenting my work across Data Science, Automa
 
 ## 💼 Freelance Services
 
+> I'm starting out and don't have a client yet. My main fronts are **data cleaning/analysis** and **Python automation**. **Full stack** is the area I'm developing now. The list below shows what I can practice today; scope and price are agreed case by case, only after I check I can deliver.
 | Service | Examples |
 |---|---|
 | 📊 **Data cleaning &amp; preparation** | Cleaning, standardizing, merging, and validating Excel or CSV datasets. |
@@ -497,6 +501,7 @@ My professional portfolio website presenting my work across Data Science, Automa
 | 🤖 **Workflow automation &amp; AI agents** | Connecting APIs, business processes, and multi-agent LLM workflows with Python and n8n. |
 | 🎨 **Front-end development** | Building and improving responsive interfaces with HTML, CSS, JavaScript, TypeScript, and React. |
 | ⚙️ **Back-end development** | Building REST APIs with FastAPI or server-side features/forms with PHP and database integrations. |
+| 🧱 **Full stack web applications** | Front-end (React, HTML, CSS, JavaScript, TypeScript) + back-end (Python/FastAPI, PHP) with database integration. |
 | 🚀 **Landing pages** | Developing responsive landing pages with clear sections, calls to action, and contact forms. |
 | 🧩 **WordPress adjustments** | Updating layouts, styles, content, themes, and basic plugin settings on existing sites. |
 | 📱 **Mobile development** | Developing or improving mobile application interfaces and features based on project scope. |
@@ -526,6 +531,8 @@ Need to organize data, automate a repetitive process, build an n8n AI workflow, 
 **Based in Brazil · Available for remote freelance projects worldwide**
 
 *Turning data into insights and ideas into practical digital solutions.*
+
+**Honest note:** I'm a beginner building with Cursor. All projects here are in development. No client, contract, or delivered result to show yet — the work is real, but it's study so far.
 
 <p>
   <a href="#top"><kbd><b>&nbsp;⬆️ Back to top&nbsp;</b></kbd></a>
@@ -599,9 +606,11 @@ Need to organize data, automate a repetitive process, build an n8n AI workflow, 
 
 ## 👨‍💻 Sobre Mim
 
-Sou **estudante de Ciência de Dados e desenvolvedor**, com atuação em análise de dados, automação com Python, orquestração de fluxos multiagente com IA e desenvolvimento full stack. Desenvolvo soluções que vão desde pipelines de dados, fábricas de software automatizadas e relatórios gerenciais até sites responsivos, landing pages e funcionalidades para aplicações.
+Sou **estudante de Ciência de Dados e desenvolvedor full stack iniciante**, aprendendo com o editor Cursor e construindo meus próprios projetos. Atuo em análise de dados, automação com Python, orquestração de fluxos multiagente com IA e **desenvolvimento full stack** (front-end e back-end). Desenvolvo soluções que vão desde pipelines de dados, fábricas de software automatizadas e relatórios gerenciais até sites responsivos, landing pages e funcionalidades para aplicações.
 
-Na área de **dados e automação**, trabalho com coleta, limpeza, transformação, exploração e visualização de informações, além da criação de pipelines multiagente no **n8n** com **OpenAI**, **DeepSeek** e **Python**. No **desenvolvimento**, utilizo tecnologias como **JavaScript, TypeScript, React, HTML, CSS, PHP e FastAPI** para criar e aprimorar experiências web, explorando também desenvolvimento mobile e integrações práticas entre sistemas.
+Sou honesto sobre onde estou: ainda não tenho cliente, contrato ou projeto entregue, e todos os projetos daqui estão em desenvolvimento. O que consigo fazer hoje vem do que existe nos meus repositórios. Não afirmo domínio, métrica ou resultado que eu não tenha produzido.
+
+Meu foco de estudo hoje tem duas frentes: organizar e tratar dados (principalmente planilhas) e automatizar essa rotina com **Python**. Ao redor delas, pratico pipelines multiagente no **n8n** com **OpenAI**, **DeepSeek** e **Python**, e **desenvolvimento full stack**: front-end com **HTML, CSS, JavaScript, TypeScript e React**, e back-end com **Python, FastAPI e PHP**, incluindo APIs e integração com banco de dados.
 
 Também realizo ajustes em sites WordPress, configurações básicas de infraestrutura e garantia de qualidade de software (QA), incluindo testes funcionais, resolução de problemas e registro de bugs. Valorizo comunicação clara, código legível, documentação, controle de versão e soluções adequadas ao escopo de cada projeto.
 
@@ -612,7 +621,7 @@ flowchart LR
     A --> D[Full Stack & Web]
     B --> B1[Python · Pandas · SQL · Power BI]
     C --> C1[n8n Multiagente · Playwright · APIs]
-    D --> D1[React · TypeScript · FastAPI · PHP]
+    D --> D1[Front-end: React · TS · JS — Back-end: FastAPI · PHP]
     B1 --> E[Solução Prática e Sustentável]
     C1 --> E
     D1 --> E
@@ -640,6 +649,7 @@ flowchart LR
 
 ## 🛠️ Como Posso Ajudar
 
+> São áreas que estudo e pratico nos meus próprios projetos. **Duas são minhas frentes principais agora** — limpeza/análise de dados e automação com Python. Full stack é onde estou crescendo. O restante é estudo e prática, não uma oferta fechada.
 <table>
   <tr>
     <td width="50%" valign="top">
@@ -675,7 +685,7 @@ flowchart LR
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h3>🌐 Desenvolvimento Front-End &amp; Full Stack</h3>
+      <h3>🌐 Desenvolvimento Full Stack (front-end + back-end)</h3>
       <ul>
         <li>Interfaces responsivas com HTML, CSS, JavaScript, TypeScript e React.</li>
         <li>APIs REST com FastAPI e lógica no servidor com PHP.</li>
@@ -1026,6 +1036,7 @@ Meu site de portfólio profissional para apresentar projetos e serviços em Ciê
 
 ## 💼 Serviços Freelance
 
+> Estou começando e ainda não tenho cliente. Minhas frentes principais são **limpeza/análise de dados** e **automação com Python**. **Full stack** é a área que estou desenvolvendo agora. A lista abaixo mostra o que consigo praticar hoje; escopo e valor são combinados caso a caso, só depois de eu conferir se consigo entregar.
 | Serviço | Exemplos |
 |---|---|
 | 📊 **Limpeza e preparação de dados** | Limpar, padronizar, unificar e validar bases de dados em Excel ou CSV. |
@@ -1035,6 +1046,7 @@ Meu site de portfólio profissional para apresentar projetos e serviços em Ciê
 | 🤖 **Automação de processos &amp; agentes de IA** | Conectar APIs, fluxos de negócio e workflows multiagente com Python e n8n. |
 | 🎨 **Desenvolvimento front-end** | Construir e aprimorar interfaces responsivas com HTML, CSS, JavaScript, TypeScript e React. |
 | ⚙️ **Desenvolvimento back-end** | Desenvolver APIs REST com FastAPI ou recursos de servidor/formulários com PHP e bancos de dados. |
+| 🧱 **Aplicações web full stack** | Front-end (React, HTML, CSS, JavaScript, TypeScript) + back-end (Python/FastAPI, PHP) com integração a banco de dados. |
 | 🚀 **Landing pages** | Desenvolver landing pages responsivas com seções bem definidas, CTAs e formulários de contato. |
 | 🧩 **Ajustes em WordPress** | Atualizar layouts, estilos, conteúdo, temas e configurações básicas de plugins em sites existentes. |
 | 📱 **Desenvolvimento mobile** | Desenvolver ou aprimorar interfaces e funcionalidades de aplicativos mobile conforme o escopo. |
@@ -1064,6 +1076,8 @@ Precisa organizar dados, automatizar um processo repetitivo, construir um fluxo 
 **Baseado no Brasil · Disponível para projetos freelance remotos no mundo todo**
 
 *Transformando dados em insights e ideias em soluções digitais práticas.*
+
+**Nota honesta:** sou iniciante e construo meus projetos com o Cursor. Todos os projetos daqui estão em desenvolvimento. Ainda não tenho cliente, contrato ou resultado entregue para mostrar — o trabalho é real, mas até aqui é estudo.
 
 <p>
   <a href="#top"><kbd><b>&nbsp;⬆️ Voltar ao topo&nbsp;</b></kbd></a>
