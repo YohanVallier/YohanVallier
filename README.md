@@ -467,7 +467,7 @@ Need to organize data, automate a repetitive process, build an n8n AI workflow, 
 **Honest note:** I'm a beginner building with Cursor. All projects here are in development. No client, contract, or delivered result to show yet — the work is real, but it's study so far.
 
 <p align="center">
-  [⬆️ Back to top](#top) · [🇧🇷 Ir para a versão em Português](#portugues)
+  <a href="#top">⬆️ Back to top</a> · <a href="#portugues">🇧🇷 Ir para a versão em Português</a>
 </p>
 
 </div>
@@ -941,7 +941,7 @@ Precisa organizar dados, automatizar um processo repetitivo, construir um fluxo 
 **Nota honesta:** sou iniciante e construo meus projetos com o Cursor. Todos os projetos daqui estão em desenvolvimento. Ainda não tenho cliente, contrato ou resultado entregue para mostrar — o trabalho é real, mas até aqui é estudo.
 
 <p align="center">
-  [⬆️ Voltar ao topo](#top) · [🇺🇸 Switch to English](#english)
+  <a href="#top">⬆️ Voltar ao topo</a> · <a href="#english">🇺🇸 Switch to English</a>
 </p>
 
 </div>
