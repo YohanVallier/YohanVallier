@@ -65,7 +65,7 @@ I'm a **Data Science student and a beginner full stack developer**. I'm learning
 
 I'm honest about where I am: I have no client, contract, or delivered project yet, and every project listed here is in development. What I can do today comes from what exists in my repositories. I don't claim expertise, metrics, or results I haven't produced.
 
-My current study focus has two fronts: organizing and cleaning data (mainly spreadsheets) and automating that routine with **Python**. Around them I practice multi-agent pipelines in **n8n** with **OpenAI**, **DeepSeek**, and **Python**, and **full stack development**: front-end with **HTML, CSS, JavaScript, TypeScript, and React**, and back-end with **Python and FastAPI**, including APIs and database integration.
+Today I practice across several fronts at once: organizing and cleaning data (including spreadsheets), automating routines with **Python**, building websites and application features, web scraping, bots, and multi-agent pipelines in **n8n** with **OpenAI**, **DeepSeek**, and **Python**. On the **full stack** side, I work on front-end with **HTML, CSS, JavaScript, TypeScript, and React**, and back-end with **Python and FastAPI**, including APIs and database integration.
 
 I also work with WordPress adjustments, basic infrastructure setup, and software quality assurance (QA), including functional testing, troubleshooting, and bug reporting. I value clear communication, readable code, documentation, version control, and solutions tailored to each project's scope.
 
@@ -540,7 +540,7 @@ Sou **estudante de Ciência de Dados e desenvolvedor full stack iniciante**. Est
 
 Sou honesto sobre onde estou: ainda não tenho cliente, contrato ou projeto entregue, e todos os projetos daqui estão em desenvolvimento. O que consigo fazer hoje vem do que existe nos meus repositórios. Não afirmo domínio, métrica ou resultado que eu não tenha produzido.
 
-Meu foco de estudo hoje tem duas frentes: organizar e tratar dados (principalmente planilhas) e automatizar essa rotina com **Python**. Ao redor delas, pratico pipelines multiagente no **n8n** com **OpenAI**, **DeepSeek** e **Python**, e **desenvolvimento full stack**: front-end com **HTML, CSS, JavaScript, TypeScript e React**, e back-end com **Python e FastAPI**, incluindo APIs e integração com banco de dados.
+Hoje pratico várias frentes ao mesmo tempo: organizar e tratar dados (incluindo planilhas), automatizar rotinas com **Python**, desenvolver sites e funcionalidades de aplicações, web scraping, bots e pipelines multiagente no **n8n** com **OpenAI**, **DeepSeek** e **Python**. No **full stack**, trabalho no front-end com **HTML, CSS, JavaScript, TypeScript e React**, e no back-end com **Python e FastAPI**, incluindo APIs e integração com banco de dados.
 
 Também realizo ajustes em sites WordPress, configurações básicas de infraestrutura e garantia de qualidade de software (QA), incluindo testes funcionais, resolução de problemas e registro de bugs. Valorizo comunicação clara, código legível, documentação, controle de versão e soluções adequadas ao escopo de cada projeto.
 
